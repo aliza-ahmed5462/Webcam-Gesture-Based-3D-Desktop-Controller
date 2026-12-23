@@ -53,3 +53,24 @@ Powered by **Python, OpenCV, and Google MediaPipe**, the system tracks 21 hand l
 - Working webcam-based gesture controller with 3–4 stable gestures using Python, OpenCV, and MediaPipe.
 - Interactive 3D scene (Three.js/Unity) or desktop controller supporting gesture-based interaction.
 - Clean GitHub repository with `README.md`, short project notes (tools used, challenges faced, and what you learned), and a 2-minute demo video showing the hand movements and corresponding screen interactions.
+
+# Proposal 
+
+# Webcam Gesture-Based 3D Desktop Controller
+
+## Objective
+Build a real-time hand gesture controller using a
+webcam to interact with a 3D environment or desktop.
+
+## Proposed Implementation
+
+1. Use OpenCV to capture webcam video.
+2. Use MediaPipe to detect hand landmarks.
+3. Implement gesture recognition using Python.
+4. Map recognised gestures to commands.
+5. Integrate gestures with a 3D environment
+   using Three.js or desktop controls using PyAutoGUI.
+
+## Expected Outcome
+A working gesture controller supporting
+3-4 stable hand gestures.
